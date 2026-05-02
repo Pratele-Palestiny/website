@@ -1,0 +1,2 @@
+# web
+Přátelé Palestiny website
