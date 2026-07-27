@@ -99,6 +99,7 @@ V případě, že se rozhodneme pro Instatic je další postup následující:
 - [ ] Framework pro psaní kampaní
     - [ ] Rozmyslet jak můžeme členstvu SPP ulehčit psaní celých kampaní k danému tématu, typicky složených z mnoha podstránek
     - [ ] Rozmyslet optimální strukturu/layout kampaně, kterou by pak byla povinnost dodržet. Chceme dát členstvu volnost a zároveň zajistit, že to ten web přechroustá ideálně bez pomoci administrátora.
+- [ ] deployment na server
 
 ## Do budoucna
 
